@@ -1,0 +1,134 @@
+{
+	"info": {
+		"_postman_id": "5cd8ecae-c47b-432a-8095-fcb9a4552f38",
+		"name": "UserManagement",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "22793051"
+	},
+	"item": [
+		{
+			"name": "user-list",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "{{localApiServer}}users/get-user-list",
+					"host": [
+						"{{localApiServer}}users"
+					],
+					"path": [
+						"get-user-list"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "create-user",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\":\"Azmat Roshan Khan\",\r\n    \"email\":\"ajju567@gmail.com\",\r\n    \"password\":\"12345678\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{localApiServer}}users/create-user",
+					"host": [
+						"{{localApiServer}}users"
+					],
+					"path": [
+						"create-user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "update-user",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"2\",\r\n    \"name\":\"Azmat Khan\",\r\n    \"email\":\"ajju5@yopmail.com\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{localApiServer}}users/update-user",
+					"host": [
+						"{{localApiServer}}users"
+					],
+					"path": [
+						"update-user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "get-user-data",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"2\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{localApiServer}}users/get-user-data",
+					"host": [
+						"{{localApiServer}}users"
+					],
+					"path": [
+						"get-user-data"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "delete-user",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\":\"2\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{localApiServer}}users/delete-user",
+					"host": [
+						"{{localApiServer}}users"
+					],
+					"path": [
+						"delete-user"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
